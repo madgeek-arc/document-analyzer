@@ -162,7 +162,7 @@ The artifact is published to the madgik Maven repository. Add to your `pom.xml`:
 <dependency>
   <groupId>eu.openaire</groupId>
   <artifactId>document-analyzer</artifactId>
-  <version>1.1.2-SNAPSHOT</version>
+  <version>1.1.2</version>
 </dependency>
 ```
 <!-- x-release-please-end -->

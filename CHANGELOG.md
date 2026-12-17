@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.2](https://github.com/madgeek-arc/document-analyzer/compare/1.1.1...1.1.2) (2026-12-17)
+
+
+### Documentation
+
+* fix the jar names and stop release-please from rewriting them ([486ab4a](https://github.com/madgeek-arc/document-analyzer/commit/486ab4a96fdd47b05d56d91ddcadeac07362eaeb))
+
 ## [1.1.1](https://github.com/madgeek-arc/document-analyzer/compare/1.1.0...1.1.1) (2026-10-26)
 
 
