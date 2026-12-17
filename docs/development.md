@@ -19,8 +19,8 @@ SPRING_AI_OPENAI_API_KEY=<key> ./mvnw spring-boot:run   # same, from source
 ./mvnw install -DskipTests                         # install the SNAPSHOT for a local host app
 ```
 
-Verified: `./mvnw verify -Ddependency-check.skip=true` passes (164 tests). Without
-`-Ddependency-check.skip=true`, `verify` also runs the OWASP check, which downloads the NVD database.
+Without `-Ddependency-check.skip=true`, `verify` also runs the OWASP check, which downloads the NVD
+database.
 
 ## Local setup notes
 

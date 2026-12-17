@@ -23,10 +23,8 @@ inject `DocumentAnalyzerService`.
 ./mvnw package -DskipTests
 ```
 
-<!-- x-release-please-start-version -->
-This produces the library jar `target/document-analyzer-1.1.2-SNAPSHOT` and the executable
-`target/document-analyzer-1.1.2-SNAPSHOT` for standalone use (only the library jar is deployed).
-<!-- x-release-please-end -->
+This produces the library jar `target/document-analyzer-<version>.jar` and the executable
+`target/document-analyzer-<version>-exec.jar` for standalone use (only the library jar is deployed).
 
 
 ## Configuration
@@ -54,11 +52,9 @@ Override as environment variables, system properties or by providing a custom .p
 
 ## Run
 
-<!-- x-release-please-start-version -->
 ```bash
-java -Dspring.ai.openai.api-key=<your-openai-key> -jar target/document-analyzer-1.1.2-SNAPSHOT
+java -Dspring.ai.openai.api-key=<your-openai-key> -jar target/document-analyzer-<version>-exec.jar
 ```
-<!-- x-release-please-end -->
 
 The API is available at `http://localhost:8666/api`.
 The Swagger UI is at `http://localhost:8666/api/swagger-ui.html`.
